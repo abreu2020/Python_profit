@@ -16,7 +16,7 @@ def limpar_numeros(valor):
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(r'C:\Users\abreu\Downloads\Profit\BITFUT_F_0_15min.csv', sep=';', encoding='latin-1')
+    df = pd.read_csv(r"C:\Users\abreu\Downloads\Profit\BITFUT_F_0_15min.csv", sep=';', encoding='latin-1')
     df = df.rename(columns={
         'Data': 'Date', 'Hora': 'Time', 'Abertura': 'Open', 
         'Máximo': 'High', 'Mínimo': 'Low', 'Fechamento': 'Close', 'Volume': 'Volume'
